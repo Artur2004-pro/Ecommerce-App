@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "name": "Apple iPhone 14",
+    "description": "Apple iPhone 14 with A15 Bionic chip, 128GB storage",
+    "price": 799.99,
+    "category": "electronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/61cwywLZR-L._AC_SL1500_.jpg",
+    "inStock": true,
+    "quantity": 103
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy S23",
+    "description": "Samsung flagship smartphone with Snapdragon 8 Gen 2 processor",
+    "price": 749.99,
+    "category": "electronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/61RZDb2mQxL._AC_SL1500_.jpg",
+    "inStock": true,
+    "quantity": 25
+  },
+  {
+    "id": 3,
+    "name": "Sony WH-1000XM5 Headphones",
+    "description": "Noise Cancelling Wireless Headphones with Alexa voice control",
+    "price": 349.99,
+    "category": "electronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+    "inStock": true,
+    "quantity": 87
+  },
+  {
+    "id": 4,
+    "name": "Nike Air Force 1",
+    "description": "Classic Nike sneakers with premium leather",
+    "price": 119.99,
+    "category": "fashion",
+    "imageUrl": "https://static.nike.com/a/images/t_default/3bed0546-eee1-4a06-b01f-1bc24298a781/custom-nike-air-force-1-low-by-you-shoes.png",
+    "inStock": true,
+    "quantity": 48
+  },
+  {
+    "id": 5,
+    "name": "Adidas Ultraboost 22",
+    "description": "Running shoes with Boost cushioning technology",
+    "price": 139.99,
+    "category": "fashion",
+    "imageUrl": "https://www.stripe3.com/cdn/shop/products/Ultraboost_22_Shoes_Black_GX3062_01_standard.jpg?v=1644096755",
+    "inStock": true,
+    "quantity": 28
+  },
+  {
+    "id": 6,
+    "name": "The Pragmatic Programmer",
+    "description": "Classic software development book by Andrew Hunt and David Thomas",
+    "price": 39.99,
+    "category": "books",
+    "imageUrl": "https://m.media-amazon.com/images/I/41as+WafrFL._SX258_BO1,204,203,200_.jpg",
+    "inStock": true,
+    "quantity": 12
+  },
+  {
+    "id": 7,
+    "name": "Clean Code",
+    "description": "A Handbook of Agile Software Craftsmanship by Robert C. Martin",
+    "price": 34.99,
+    "category": "books",
+    "imageUrl": "https://m.media-amazon.com/images/I/41-sN-mzwKL._SX374_BO1,204,203,200_.jpg",
+    "inStock": true,
+    "quantity": 20
+  },
+  {
+    "id": 8,
+    "name": "Dyson V11 Vacuum Cleaner",
+    "description": "Cordless vacuum cleaner with powerful suction",
+    "price": 599.99,
+    "category": "home-appliances",
+    "imageUrl": "https://eldorado.am/media/catalog/product/cache/b636eac9f5e866652b5cbe8cee86d97c/d/y/dyson_v11.jpg",
+    "inStock": true,
+    "quantity": 16
+  },
+  {
+    "id": 9,
+    "name": "Apple MacBook Air M2",
+    "description": "Apple MacBook Air with M2 chip, 16GB RAM, 512GB SSD",
+    "price": 1299.99,
+    "category": "electronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/71TPda7cwUL._AC_SL1500_.jpg",
+    "inStock": true,
+    "quantity": 45
+  },
+  {
+    "id": 10,
+    "name": "Logitech MX Master 3",
+    "description": "Advanced Wireless Mouse with ergonomic design",
+    "price": 99.99,
+    "category": "electronics",
+    "imageUrl": "https://i.rtings.com/assets/products/UPOdtAiR/logitech-mx-master-3/design-large.jpg?format=auto",
+    "inStock": true,
+    "quantity": 60
+  },
+  {
+    "id": 11,
+    "name": "Canon EOS R6 Camera",
+    "description": "Full-frame mirrorless camera with 20fps shooting",
+    "price": 2499.99,
+    "category": "electronics",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0XMEKT4WjoC5LkFCStSLFkC9H1j6yW6QwMQ&s",
+    "inStock": true,
+    "quantity": 10
+  },
+  {
+    "id": 12,
+    "name": "Bose QuietComfort 45",
+    "description": "Noise Cancelling Wireless Headphones",
+    "price": 329.99,
+    "category": "electronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/51HHABMPoVL._UF894,1000_QL80_.jpg",
+    "inStock": true,
+    "quantity": 35
+  },
+  {
+    "id": 13,
+    "name": "Samsung QLED 65 TV",
+    "description": "65-inch 4K Smart QLED TV with HDR support",
+    "price": 1099.99,
+    "category": "electronics",
+    "imageUrl": "https://images.samsung.com/is/image/samsung/p6pim/in/qa65q70daulxl/gallery/in-qled-q70d-qa65q70daulxl-539990495?$684_547_PNG$",
+    "inStock": true,
+    "quantity": 20
+  },
+  {
+    "id": 14,
+    "name": "Sony PlayStation 5",
+    "description": "Next-gen gaming console with ultra-fast SSD",
+    "price": 499.99,
+    "category": "electronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/619BkvKW35L._AC_SL1500_.jpg",
+    "inStock": true,
+    "quantity": 15
+  },
+  {
+    "id": 15,
+    "name": "Nintendo Switch OLED",
+    "description": "Portable gaming console with OLED display",
+    "price": 349.99,
+    "category": "electronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/61-PblYntsL._AC_SL1500_.jpg",
+    "inStock": true,
+    "quantity": 25
+  },
+  {
+    "id": 16,
+    "name": "Adidas NMD R1",
+    "description": "Stylish sneakers for everyday wear",
+    "price": 129.99,
+    "category": "fashion",
+    "imageUrl": "https://www.futbolemotion.com/imagesarticulos/206962/grandes/zapatilla-adidas-nmd-r1-negro-0.webp",
+    "inStock": true,
+    "quantity": 40
+  },
+  {
+    "id": 17,
+    "name": "Puma RS-X3",
+    "description": "Running sneakers with cushioning",
+    "price": 119.99,
+    "category": "fashion",
+    "imageUrl": "https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_2000,h_2000/global/401263/02/fnd/EEA/fmt/png/RS-X-Efekt-BB-Sneakers",
+    "inStock": true,
+    "quantity": 30
+  },
+  {
+    "id": 18,
+    "name": "The Lean Startup",
+    "description": "Book by Eric Ries about building startups",
+    "price": 29.99,
+    "category": "books",
+    "imageUrl": "https://bayinternationalschool.com/wp-content/uploads/2021/10/product7.jpg",
+    "inStock": true,
+    "quantity": 18
+  },
+  {
+    "id": 19,
+    "name": "Eloquent JavaScript",
+    "description": "Book by Marijn Haverbeke on JavaScript programming",
+    "price": 39.99,
+    "category": "books",
+    "imageUrl": "https://m.media-amazon.com/images/I/41as+WafrFL._SX258_BO1,204,203,200_.jpg",
+    "inStock": true,
+    "quantity": 22
+  },
+  {
+    "id": 20,
+    "name": "Instant Pot Duo 7-in-1",
+    "description": "Multicooker with pressure cooking, slow cook, rice cook, yogurt",
+    "price": 89.99,
+    "category": "home-appliances",
+    "imageUrl": "https://m.media-amazon.com/images/I/61PUssDquYL._UF894,1000_QL80_.jpg",
+    "inStock": true,
+    "quantity": 14
+  },
+  {
+    "id": 21,
+    "name": "HP Spectre x360",
+    "description": "Convertible laptop with touchscreen",
+    "price": 1199.99,
+    "category": "electronics",
+    "imageUrl": "https://img-cdn.tnwcdn.com/image?fit=1280%2C720&url=https%3A%2F%2Fcdn0.tnwcdn.com%2Fwp-content%2Fblogs.dir%2F1%2Ffiles%2F2021%2F08%2FHP-Spectre-x360-14-1-of-7.jpg&signature=b273734ba382a58d403431a960fd1708",
+    "inStock": true,
+    "quantity": 22
+  },
+  {
+    "id": 22,
+    "name": "Microsoft Surface Pro 9",
+    "description": "2-in-1 laptop with detachable keyboard",
+    "price": 999.99,
+    "category": "electronics",
+    "imageUrl": "https://i.pcmag.com/imagery/reviews/04oXeqT4MuFbMo7fc7QSrAx-2.fit_lim.size_1200x630.v1680110421.jpg",
+    "inStock": true,
+    "quantity": 19
+  },
+  {
+    "id": 23,
+    "name": "JBL Flip 6",
+    "description": "Portable Bluetooth speaker",
+    "price": 129.99,
+    "category": "electronics",
+    "imageUrl": "https://www.smartbox.am/webroot/myfiles/images/products/jbl/Flip6/jbl-parlantes-parlante-jbl-flip-6-1-1-1655152285.jpg",
+    "inStock": true,
+    "quantity": 33
+  },
+  {
+    "id": 24,
+    "name": "Fitbit Charge 5",
+    "description": "Fitness tracker with heart rate monitor",
+    "price": 149.99,
+    "category": "electronics",
+    "imageUrl": "https://mobilemob.com.au/cdn/shop/articles/opti-fitbit-charge-5-tracker.jpg?v=1630131372&width=1100",
+    "inStock": true,
+    "quantity": 40
+  },
+  {
+    "id": 25,
+    "name": "Canon PIXMA TS6320",
+    "description": "Wireless All-in-One Inkjet Printer",
+    "price": 179.99,
+    "category": "electronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/81b9Sw9BerL.jpg",
+    "inStock": true,
+    "quantity": 28
+  },
+  {
+    "id": 26,
+    "name": "Sony Alpha a6400",
+    "description": "Mirrorless Camera with 4K video",
+    "price": 899.99,
+    "category": "electronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/71zs+RZUggL._UF894,1000_QL80_.jpg",
+    "inStock": true,
+    "quantity": 12
+  },
+  {
+    "id": 27,
+    "name": "KitchenAid Stand Mixer",
+    "description": "5-quart mixer with tilt-head design",
+    "price": 379.99,
+    "category": "home-appliances",
+    "imageUrl": "https://www.designlinesmagazine.com/media/2024/10/Kitchenaid-4-930x744@2x.jpg",
+    "inStock": true,
+    "quantity": 8
+  },
+  {
+    "id": 28,
+    "name": "Dyson Airwrap Complete",
+    "description": "Hair styling tool with multiple attachments",
+    "price": 549.99,
+    "category": "home-appliances",
+    "imageUrl": "https://eldorado.am/media/catalog/product/cache/1ce2c9f2d2893b654c98d7541b2cde60/d/y/dyson_hs05_fbn_airwrap_complete_long_fuchsianickel.jpg",
+    "inStock": true,
+    "quantity": 14
+  },
+  {
+    "id": 29,
+    "name": "Breville Barista Express",
+    "description": "Espresso machine with grinder",
+    "price": 699.99,
+    "category": "home-appliances",
+    "imageUrl": "https://m.media-amazon.com/images/I/615uYdsAXRL._UF894,1000_QL80_.jpg",
+    "inStock": true,
+    "quantity": 10
+  },
+  {
+    "id": 30,
+    "name": "Nespresso VertuoPlus",
+    "description": "Coffee and espresso maker",
+    "price": 199.99,
+    "category": "home-appliances",
+    "imageUrl": "https://www.nespresso.com/ecom/medias/sys_master/public/15191094689822/Desktop-PDP-6272x2432-1.jpg?impolicy=productPdpSafeZone&imwidth=1238",
+    "inStock": true,
+    "quantity": 20
+  },
+  {
+    "id": 31,
+    "name": "The Catcher in the Rye",
+    "description": "Classic novel by J.D. Salinger",
+    "price": 14.99,
+    "category": "books",
+    "imageUrl": "https://savethecat.com/wp-content/uploads/2019/05/243a0ba33adbee20d3ed689fbf712ec8-jd-salinger-holden-caulfield.jpg",
+    "inStock": true,
+    "quantity": 50
+  },
+  {
+    "id": 32,
+    "name": "To Kill a Mockingbird",
+    "description": "Classic novel by Harper Lee",
+    "price": 18.99,
+    "category": "books",
+    "imageUrl": "https://i0.wp.com/www.mindfulmuslimreader.com/wp-content/uploads/2022/10/mockingbird-e1677701734505.webp?fit=988%2C1607&ssl=1",
+    "inStock": true,
+    "quantity": 45
+  },
+  {
+    "id": 33,
+    "name": "1984",
+    "description": "Dystopian novel by George Orwell",
+    "price": 12.99,
+    "category": "books",
+    "imageUrl": "https://m.media-amazon.com/images/I/71kxa1-0mfL.jpg",
+    "inStock": true,
+    "quantity": 60
+  },
+  {
+    "id": 34,
+    "name": "The Hobbit",
+    "description": "Fantasy novel by J.R.R. Tolkien",
+    "price": 16.99,
+    "category": "books",
+    "imageUrl": "https://m.media-amazon.com/images/I/91b0C2YNSrL.jpg",
+    "inStock": true,
+    "quantity": 35
+  },
+  {
+    "id": 35,
+    "name": "Apple Watch Series 9",
+    "description": "Latest Apple smartwatch with fitness tracking",
+    "price": 399.99,
+    "category": "electronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/71bf9IpGjtL._AC_SL1500_.jpg",
+    "inStock": true,
+    "quantity": 55
+  },
+  {
+    "id": 36,
+    "name": "Samsung Galaxy Watch 6",
+    "description": "Smartwatch with health monitoring",
+    "price": 349.99,
+    "category": "electronics",
+    "imageUrl": "https://d1sh47nr05d35z.cloudfront.net/catalog/product/s/a/samsung_galaxy_watch6_classic_47mm_r960_black-1.jpg?width=265&height=265&store=default&image-type=image",
+    "inStock": true,
+    "quantity": 40
+  },
+  {
+    "id": 37,
+    "name": "Sony Bravia 55 TV",
+    "description": "55-inch 4K Ultra HD Smart TV",
+    "price": 799.99,
+    "category": "electronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/81VxRGYJzwL._UF1000,1000_QL80_.jpg",
+    "inStock": true,
+    "quantity": 15
+  },
+  {
+    "id": 38,
+    "name": "LG Refrigerator 260L",
+    "description": "Double door refrigerator with freezer",
+    "price": 599.99,
+    "category": "home-appliances",
+    "imageUrl": "https://www.lg.com/np/images/refrigerators/md07539713/gallery/GL-S292RDSX-Refrigerators-Front-View-D-01.jpg",
+    "inStock": true,
+    "quantity": 12
+  },
+  {
+    "id": 39,
+    "name": "Whirlpool Washing Machine",
+    "description": "Front load washing machine 7kg",
+    "price": 499.99,
+    "category": "home-appliances",
+    "imageUrl": "https://www.beaconelectrical.co.uk/image_resize/crop/mw1500/mh750/products/8489/screenshot-2024-12-17-155256.jpg",
+    "inStock": true,
+    "quantity": 10
+  },
+  {
+    "id": 40,
+    "name": "Philips Air Fryer XXL",
+    "description": "Air fryer for healthy cooking",
+    "price": 299.99,
+    "category": "home-appliances",
+    "imageUrl": "https://m.media-amazon.com/images/I/51AfutJVGVL.jpg",
+    "inStock": true,
+    "quantity": 18
+  },
+  {
+    "id": 41,
+    "name": "Asus ROG Zephyrus G14",
+    "description": "Gaming laptop with AMD Ryzen 9",
+    "price": 1499.99,
+    "category": "electronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/71o6nKXmjTL._UF894,1000_QL80_.jpg",
+    "inStock": true,
+    "quantity": 20
+  },
+  {
+    "id": 42,
+    "name": "Razer BlackWidow V4",
+    "description": "Mechanical gaming keyboard",
+    "price": 139.99,
+    "category": "electronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/81EEknaRvIL.jpg",
+    "inStock": true,
+    "quantity": 35
+  },
+  {
+    "id": 43,
+    "name": "Logitech G502 Hero",
+    "description": "High-performance gaming mouse",
+    "price": 79.99,
+    "category": "electronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/61mpMH5TzkL._AC_SL1500_.jpg",
+    "inStock": true,
+    "quantity": 50
+  },
+  {
+    "id": 44,
+    "name": "Sony WF-1000XM4",
+    "description": "Noise cancelling true wireless earbuds",
+    "price": 279.99,
+    "category": "electronics",
+    "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+    "inStock": true,
+    "quantity": 40
+  },
+  {
+    "id": 45,
+    "name": "Kindle Paperwhite",
+    "description": "Waterproof e-reader with built-in light",
+    "price": 129.99,
+    "category": "electronics",
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/hermano/verge/product/image/10341/247464_Kindle_Paperwhite_ALiszewski_0002.jpg?quality=90&strip=all&crop=16.666666666667%2C0%2C66.666666666667%2C100&w=2400",
+    "inStock": true,
+    "quantity": 60
+  },
+  {
+    "id": 46,
+    "name": "Levi's 501 Original Fit Jeans",
+    "description": "Classic straight leg jeans",
+    "price": 59.99,
+    "category": "fashion",
+    "imageUrl": "https://i.ebayimg.com/images/g/~u4AAeSwA4tosFsg/s-l1200.jpg",
+    "inStock": true,
+    "quantity": 70
+  },
+  {
+    "id": 47,
+    "name": "North Face Jacket",
+    "description": "Waterproof and windproof jacket",
+    "price": 199.99,
+    "category": "fashion",
+    "imageUrl": "https://www.bfgcdn.com/1500_1500_90/002-3160-0211/the-north-face-whiton-3l-jacket-waterproof-jacket.jpg",
+    "inStock": true,
+    "quantity": 25
+  },
+  {
+    "id": 48,
+    "name": "Ray-Ban Wayfarer Sunglasses",
+    "description": "Classic style sunglasses",
+    "price": 149.99,
+    "category": "fashion",
+    "imageUrl": "https://images2.ray-ban.com//cdn-record-files-pi/3dbb02b7-4a0b-482e-a9de-abfd011dc852/07c02424-7be4-435a-a5c9-ac3700bac2a3/0RB2132__652758_030A.png?impolicy=RB_Product_clone&width=700&bgc=%23f2f2f2",
+    "inStock": true,
+    "quantity": 40
+  },
+  {
+    "id": 49,
+    "name": "Herschel Little America Backpack",
+    "description": "Classic mountaineering backpack",
+    "price": 109.99,
+    "category": "fashion",
+    "imageUrl": "https://herschel.com/content/dam/herschel/products/11484/11484-02090-OS_01.jpg",
+    "inStock": true,
+    "quantity": 35
+  },
+  {
+    "id": 50,
+    "name": "Apple iPad Air",
+    "description": "10.9-inch tablet with A14 Bionic chip",
+    "price": 599.99,
+    "category": "electronics",
+    "imageUrl": "https://www.yerevanmobile.am/media/catalog/product/cache/07720dad39bc68bc6b838050c0f2e34d/a/i/air_11.jpg",
+    "inStock": true,
+    "quantity": 45
+  }
+]
